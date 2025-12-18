@@ -1,0 +1,117 @@
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    color: #f1f1f1;
+}
+header{
+    text-align: center;
+}
+img{
+    margin: 20px 0;
+    max-width: 100%;
+    height: auto;
+}
+.menu-container{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+.menu-item{
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #f1f1f1;
+    text-align: center;
+    font-size: 25px;
+    flex-grow: 1;
+}
+.menu-item:hover{
+    background-color: #575757;
+}
+#about{
+    background-color: #230d5b;
+}
+#invention{
+    background-color: #2d0593;
+}
+#reference{
+    background-color: #230d5b;
+}
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+}
+
+section p {
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+@media(max-width:768px){
+    body{
+        padding:0;
+        margin: 0;
+    }
+
+    header{
+        padding-bottom: 20px;
+    }
+
+    header h1{
+        font-size: 26px;
+    }
+
+    header h2{
+        font-size: 18px;
+    }
+
+    /*Menu em coluna*/
+    .menu-container{
+        flex-direction: column;
+        align-items: center;
+        margin-top: 15px;
+        padding: 0;
+        width: 100%;
+    }
+
+    .menu-container li{
+        width: 100%;
+    }
+
+    .menu-item{
+        display: block;
+        width: 100%;
+        font-size: 18px;
+        padding: 12px 0;
+        text-align: center;
+        border-top: 1px solid #444;
+    }
+
+    .menu-item:hover {
+        background-color: #444;
+    }
+
+    /* Section menores no celular*/
+    section{
+        padding: 40px 15px;
+        min-height: auto;
+    }
+
+    section h4{
+        font-size: 20px;
+        margin-bottom: 15px;
+    }
+
+    section p{
+        font-size: 16px;
+        max-width: 100%;
+    }
+
+    section img{
+        width: 100%;
+        max-width: 320px;
+    }
+}
